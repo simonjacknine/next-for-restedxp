@@ -1,6 +1,10 @@
 # RestedXP guide contract
 
-NextRestedXP registers `guide:restedxp` with NextConnectAPI 1.0. The alpha targets WoW Forever 1.60.1.71619 (interface 16001). Connect handles login and enablement. The adapter looks up the host on demand and keeps no host references, timers or subscriptions.
+NextRestedXP registers `guide:restedxp` with NextConnectAPI 1.0. Connect handles login and enablement. The adapter looks up the host on demand and keeps no host references, timers or subscriptions.
+
+**Client preview** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic, Retail. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+[RXPGuides.toc](https://github.com/RestedXP/RXPGuides/blob/v4.11.48/RXPGuides.toc) loads Targeting.lua and includes Mainline guides. Retail is provisional. The host declares 120105, while the plugin tests 120107. Check that the host loads and returns targets in the actual game.
 
 ## Host versions
 
